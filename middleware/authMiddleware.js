@@ -1,5 +1,6 @@
 const jwt = require("jsonwebtoken");
 
+// Validate bearer tokens before protected handlers run.
 function authMiddleware(req, res, next) {
   const authorization = req.headers.authorization;
 
