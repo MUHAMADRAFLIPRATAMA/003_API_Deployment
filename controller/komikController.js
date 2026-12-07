@@ -1,3 +1,4 @@
+// Use shared Sequelize models for comic resources.
 const db = require("../models");
 
 async function getAllKomik(req, res) {
