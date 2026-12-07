@@ -3,6 +3,7 @@ const connectDatabase = require("./config/db");
 
 const app = express();
 
+// Accept JSON request bodies from API clients.
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
