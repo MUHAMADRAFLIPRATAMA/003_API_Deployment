@@ -1,5 +1,6 @@
 // Load database models for authentication operations.
 const db = require("../models");
+// Hash passwords before persistence and compare them during login.
 const bcrypt = require("bcrypt");
 const jwt = require("jsonwebtoken");
 
